@@ -1,19 +1,12 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+Hi Everyone My Name is : Mohammed Zaid i have created this solo Project ,using Scrimba .
+While building this project i have some advance CSS properties like
+*Flex-box
+*Animation 
+*How to choose Colors(using color pallet)
+*How to use FIGMA for UI
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
-
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
-
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
-
+I recommend you to have a look at my repositories and suggest me if you i update any thing for it 
+i will be happy to see your recommendations
+DO visit the SCRIMBA for learning FULLSTACK DEVELOPMENT OR OTHER COURSES , HERE IS THE LINK YOU WILL GET 20% OFF
+https://scrimba.com/?via=u4293da2
 Happy Coding!
